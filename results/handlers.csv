@@ -1,0 +1,742 @@
+﻿path,line,end_line,scope,star,caught,kind,broad,pass_only,has_raise,raise_lines
+asyncio/__main__.py,36,37,AsyncIOInteractiveConsole.runcode.callback,0,SystemExit,other,0,0,1,37
+asyncio/__main__.py,38,41,AsyncIOInteractiveConsole.runcode.callback,0,KeyboardInterrupt,other,0,0,0,
+asyncio/__main__.py,42,44,AsyncIOInteractiveConsole.runcode.callback,0,BaseException,base,1,0,0,
+asyncio/__main__.py,53,54,AsyncIOInteractiveConsole.runcode.callback,0,BaseException,base,1,0,0,
+asyncio/__main__.py,60,61,AsyncIOInteractiveConsole.runcode,0,SystemExit,other,0,0,1,61
+asyncio/__main__.py,62,66,AsyncIOInteractiveConsole.runcode,0,BaseException,base,1,0,0,
+asyncio/__main__.py,112,113,<module>,0,ImportError,other,0,1,0,
+asyncio/__main__.py,122,126,<module>,0,KeyboardInterrupt,other,0,0,0,
+asyncio/base_events.py,35,36,<module>,0,ImportError,other,0,0,0,
+asyncio/base_events.py,95,97,_set_reuseport,0,OSError,other,0,0,1,96
+asyncio/base_events.py,127,128,_ipaddr_info,0,"(TypeError, ValueError)",other,0,0,0,
+asyncio/base_events.py,152,153,_ipaddr_info,0,OSError,other,0,1,0,
+asyncio/base_events.py,371,376,Server.serve_forever,0,exceptions.CancelledError,other,0,0,1,376
+asyncio/base_events.py,606,610,BaseEventLoop.shutdown_default_executor,0,TimeoutError,other,0,0,0,
+asyncio/base_events.py,620,622,BaseEventLoop._do_shutdown,0,Exception,exception,1,0,0,
+asyncio/base_events.py,679,685,BaseEventLoop.run_until_complete,0,<bare>,bare,1,0,1,685
+asyncio/base_events.py,921,923,BaseEventLoop.sock_sendfile,0,exceptions.SendfileNotAvailableError,other,0,0,1,923
+asyncio/base_events.py,998,1004,BaseEventLoop._connect_sock,0,OSError,other,0,0,0,
+asyncio/base_events.py,1012,1016,BaseEventLoop._connect_sock,0,OSError,other,0,0,1,1016
+asyncio/base_events.py,1017,1020,BaseEventLoop._connect_sock,0,<bare>,bare,1,0,1,1020
+asyncio/base_events.py,1110,1111,BaseEventLoop.create_connection,0,OSError,other,0,0,0,
+asyncio/base_events.py,1193,1195,BaseEventLoop._create_connection_transport,0,<bare>,bare,1,0,1,1195
+asyncio/base_events.py,1234,1236,BaseEventLoop.sendfile,0,exceptions.SendfileNotAvailableError,other,0,0,1,1236
+asyncio/base_events.py,1315,1319,BaseEventLoop.start_tls,0,BaseException,base,1,0,1,1319
+asyncio/base_events.py,1361,1362,BaseEventLoop.create_datagram_endpoint,0,FileNotFoundError,other,0,1,0,
+asyncio/base_events.py,1363,1367,BaseEventLoop.create_datagram_endpoint,0,OSError,other,0,0,0,
+asyncio/base_events.py,1422,1425,BaseEventLoop.create_datagram_endpoint,0,OSError,other,0,0,0,
+asyncio/base_events.py,1426,1429,BaseEventLoop.create_datagram_endpoint,0,<bare>,bare,1,0,1,1429
+asyncio/base_events.py,1451,1453,BaseEventLoop.create_datagram_endpoint,0,<bare>,bare,1,0,1,1453
+asyncio/base_events.py,1547,1553,BaseEventLoop.create_server,0,socket.error,other,0,0,0,
+asyncio/base_events.py,1573,1584,BaseEventLoop.create_server,0,OSError,other,0,0,1,1584
+asyncio/base_events.py,1655,1657,BaseEventLoop.connect_read_pipe,0,<bare>,bare,1,0,1,1657
+asyncio/base_events.py,1671,1673,BaseEventLoop.connect_write_pipe,0,<bare>,bare,1,0,1,1673
+asyncio/base_events.py,1860,1861,BaseEventLoop.call_exception_handler,0,"(SystemExit, KeyboardInterrupt)",other,0,0,1,1861
+asyncio/base_events.py,1862,1867,BaseEventLoop.call_exception_handler,0,BaseException,base,1,0,0,
+asyncio/base_events.py,1886,1887,BaseEventLoop.call_exception_handler,0,"(SystemExit, KeyboardInterrupt)",other,0,0,1,1887
+asyncio/base_events.py,1888,1905,BaseEventLoop.call_exception_handler,0,BaseException,base,1,0,0,
+asyncio/base_events.py,1897,1898,BaseEventLoop.call_exception_handler,0,"(SystemExit, KeyboardInterrupt)",other,0,0,1,1898
+asyncio/base_events.py,1899,1905,BaseEventLoop.call_exception_handler,0,BaseException,base,1,0,0,
+asyncio/base_subprocess.py,38,40,BaseSubprocessTransport.__init__,0,<bare>,bare,1,0,1,40
+asyncio/base_subprocess.py,118,119,BaseSubprocessTransport.close,0,ProcessLookupError,other,0,1,0,
+asyncio/base_subprocess.py,185,186,BaseSubprocessTransport._connect_pipes,0,"(SystemExit, KeyboardInterrupt)",other,0,0,1,186
+asyncio/base_subprocess.py,187,189,BaseSubprocessTransport._connect_pipes,0,BaseException,base,1,0,0,
+asyncio/coroutines.py,68,72,_format_coroutine.is_running,0,AttributeError,other,0,0,0,
+asyncio/coroutines.py,71,72,_format_coroutine.is_running,0,AttributeError,other,0,0,0,
+asyncio/events.py,89,90,Handle._run,0,"(SystemExit, KeyboardInterrupt)",other,0,0,1,90
+asyncio/events.py,91,102,Handle._run,0,BaseException,base,1,0,0,
+asyncio/events.py,685,686,BaseDefaultEventLoopPolicy.get_event_loop,0,AttributeError,other,0,1,0,
+asyncio/events.py,850,851,<module>,0,ImportError,other,0,1,0,
+asyncio/futures.py,306,307,_get_loop,0,AttributeError,other,0,1,0,
+asyncio/futures.py,426,427,<module>,0,ImportError,other,0,1,0,
+asyncio/locks.py,116,119,Lock.acquire,0,exceptions.CancelledError,other,0,0,1,119
+asyncio/locks.py,147,148,Lock._wake_up_first,0,StopIteration,other,0,0,0,
+asyncio/locks.py,278,279,Condition.wait,0,exceptions.CancelledError,other,0,0,0,
+asyncio/locks.py,389,393,Semaphore.acquire,0,exceptions.CancelledError,other,0,0,1,393
+asyncio/proactor_events.py,33,36,_set_socket_extra,0,socket.error,other,0,0,0,
+asyncio/proactor_events.py,41,43,_set_socket_extra,0,socket.error,other,0,0,0,
+asyncio/proactor_events.py,241,242,_ProactorReadPipeTransport._eof_received,0,"(SystemExit, KeyboardInterrupt)",other,0,0,1,242
+asyncio/proactor_events.py,243,246,_ProactorReadPipeTransport._eof_received,0,BaseException,base,1,0,0,
+asyncio/proactor_events.py,266,267,_ProactorReadPipeTransport._data_received,0,"(SystemExit, KeyboardInterrupt)",other,0,0,1,267
+asyncio/proactor_events.py,268,272,_ProactorReadPipeTransport._data_received,0,BaseException,base,1,0,0,
+asyncio/proactor_events.py,307,312,_ProactorReadPipeTransport._loop_reading,0,ConnectionAbortedError,other,0,0,0,
+asyncio/proactor_events.py,313,314,_ProactorReadPipeTransport._loop_reading,0,ConnectionResetError,other,0,0,0,
+asyncio/proactor_events.py,315,316,_ProactorReadPipeTransport._loop_reading,0,OSError,other,0,0,0,
+asyncio/proactor_events.py,317,319,_ProactorReadPipeTransport._loop_reading,0,exceptions.CancelledError,other,0,0,1,319
+asyncio/proactor_events.py,412,413,_ProactorBaseWritePipeTransport._loop_writing,0,ConnectionResetError,other,0,0,0,
+asyncio/proactor_events.py,414,415,_ProactorBaseWritePipeTransport._loop_writing,0,OSError,other,0,0,0,
+asyncio/proactor_events.py,540,541,_ProactorDatagramTransport._loop_writing,0,OSError,other,0,0,0,
+asyncio/proactor_events.py,542,543,_ProactorDatagramTransport._loop_writing,0,Exception,exception,1,0,0,
+asyncio/proactor_events.py,579,580,_ProactorDatagramTransport._loop_reading,0,OSError,other,0,0,0,
+asyncio/proactor_events.py,581,583,_ProactorDatagramTransport._loop_reading,0,exceptions.CancelledError,other,0,0,1,583
+asyncio/proactor_events.py,737,738,BaseProactorEventLoop._sock_sendfile_native,0,"(AttributeError, io.UnsupportedOperation)",other,0,0,1,738
+asyncio/proactor_events.py,741,742,BaseProactorEventLoop._sock_sendfile_native,0,OSError,other,0,0,1,742
+asyncio/proactor_events.py,805,807,BaseProactorEventLoop._loop_self_reading,0,exceptions.CancelledError,other,0,0,0,
+asyncio/proactor_events.py,808,809,BaseProactorEventLoop._loop_self_reading,0,"(SystemExit, KeyboardInterrupt)",other,0,0,1,809
+asyncio/proactor_events.py,810,815,BaseProactorEventLoop._loop_self_reading,0,BaseException,base,1,0,0,
+asyncio/proactor_events.py,832,836,BaseProactorEventLoop._write_to_self,0,OSError,other,0,0,0,
+asyncio/proactor_events.py,864,874,BaseProactorEventLoop._start_serving.loop,0,OSError,other,0,0,0,
+asyncio/proactor_events.py,875,876,BaseProactorEventLoop._start_serving.loop,0,exceptions.CancelledError,other,0,0,0,
+asyncio/queues.py,121,134,Queue.put,0,<bare>,bare,1,0,1,134
+asyncio/queues.py,126,129,Queue.put,0,ValueError,other,0,1,0,
+asyncio/queues.py,159,172,Queue.get,0,<bare>,bare,1,0,1,172
+asyncio/queues.py,164,167,Queue.get,0,ValueError,other,0,1,0,
+asyncio/runners.py,108,112,Runner.run,0,ValueError,other,0,0,0,
+asyncio/runners.py,119,124,Runner.run,0,exceptions.CancelledError,other,0,0,1,123 124
+asyncio/selector_events.py,20,21,<module>,0,ImportError,other,0,0,0,
+asyncio/selector_events.py,38,40,<module>,0,OSError,other,0,0,0,
+asyncio/selector_events.py,47,48,_test_selector_event,0,KeyError,other,0,0,0,
+asyncio/selector_events.py,136,137,BaseSelectorEventLoop._read_from_self,0,InterruptedError,other,0,0,0,
+asyncio/selector_events.py,138,139,BaseSelectorEventLoop._read_from_self,0,BlockingIOError,other,0,0,0,
+asyncio/selector_events.py,153,157,BaseSelectorEventLoop._write_to_self,0,OSError,other,0,0,0,
+asyncio/selector_events.py,183,185,BaseSelectorEventLoop._accept_connection,0,"(BlockingIOError, InterruptedError, ConnectionAbortedError)",other,0,0,0,
+asyncio/selector_events.py,186,205,BaseSelectorEventLoop._accept_connection,0,OSError,other,0,0,1,205
+asyncio/selector_events.py,236,242,BaseSelectorEventLoop._accept_connection2,0,BaseException,base,1,0,1,242
+asyncio/selector_events.py,245,246,BaseSelectorEventLoop._accept_connection2,0,"(SystemExit, KeyboardInterrupt)",other,0,0,1,246
+asyncio/selector_events.py,247,258,BaseSelectorEventLoop._accept_connection2,0,BaseException,base,1,0,0,
+asyncio/selector_events.py,265,267,BaseSelectorEventLoop._ensure_fd_no_transport,0,"(AttributeError, TypeError, ValueError)",other,0,0,1,267
+asyncio/selector_events.py,270,271,BaseSelectorEventLoop._ensure_fd_no_transport,0,KeyError,other,0,1,0,
+asyncio/selector_events.py,283,285,BaseSelectorEventLoop._add_reader,0,KeyError,other,0,0,0,
+asyncio/selector_events.py,299,300,BaseSelectorEventLoop._remove_reader,0,KeyError,other,0,0,0,
+asyncio/selector_events.py,320,322,BaseSelectorEventLoop._add_writer,0,KeyError,other,0,0,0,
+asyncio/selector_events.py,337,338,BaseSelectorEventLoop._remove_writer,0,KeyError,other,0,0,0,
+asyncio/selector_events.py,386,387,BaseSelectorEventLoop.sock_recv,0,"(BlockingIOError, InterruptedError)",other,0,1,0,
+asyncio/selector_events.py,407,408,BaseSelectorEventLoop._sock_recv,0,"(BlockingIOError, InterruptedError)",other,0,0,0,
+asyncio/selector_events.py,409,410,BaseSelectorEventLoop._sock_recv,0,"(SystemExit, KeyboardInterrupt)",other,0,0,1,410
+asyncio/selector_events.py,411,412,BaseSelectorEventLoop._sock_recv,0,BaseException,base,1,0,0,
+asyncio/selector_events.py,427,428,BaseSelectorEventLoop.sock_recv_into,0,"(BlockingIOError, InterruptedError)",other,0,1,0,
+asyncio/selector_events.py,445,446,BaseSelectorEventLoop._sock_recv_into,0,"(BlockingIOError, InterruptedError)",other,0,0,0,
+asyncio/selector_events.py,447,448,BaseSelectorEventLoop._sock_recv_into,0,"(SystemExit, KeyboardInterrupt)",other,0,0,1,448
+asyncio/selector_events.py,449,450,BaseSelectorEventLoop._sock_recv_into,0,BaseException,base,1,0,0,
+asyncio/selector_events.py,467,468,BaseSelectorEventLoop.sock_recvfrom,0,"(BlockingIOError, InterruptedError)",other,0,1,0,
+asyncio/selector_events.py,485,486,BaseSelectorEventLoop._sock_recvfrom,0,"(BlockingIOError, InterruptedError)",other,0,0,0,
+asyncio/selector_events.py,487,488,BaseSelectorEventLoop._sock_recvfrom,0,"(SystemExit, KeyboardInterrupt)",other,0,0,1,488
+asyncio/selector_events.py,489,490,BaseSelectorEventLoop._sock_recvfrom,0,BaseException,base,1,0,0,
+asyncio/selector_events.py,508,509,BaseSelectorEventLoop.sock_recvfrom_into,0,"(BlockingIOError, InterruptedError)",other,0,1,0,
+asyncio/selector_events.py,527,528,BaseSelectorEventLoop._sock_recvfrom_into,0,"(BlockingIOError, InterruptedError)",other,0,0,0,
+asyncio/selector_events.py,529,530,BaseSelectorEventLoop._sock_recvfrom_into,0,"(SystemExit, KeyboardInterrupt)",other,0,0,1,530
+asyncio/selector_events.py,531,532,BaseSelectorEventLoop._sock_recvfrom_into,0,BaseException,base,1,0,0,
+asyncio/selector_events.py,550,551,BaseSelectorEventLoop.sock_sendall,0,"(BlockingIOError, InterruptedError)",other,0,0,0,
+asyncio/selector_events.py,574,575,BaseSelectorEventLoop._sock_sendall,0,"(BlockingIOError, InterruptedError)",other,0,0,0,
+asyncio/selector_events.py,576,577,BaseSelectorEventLoop._sock_sendall,0,"(SystemExit, KeyboardInterrupt)",other,0,0,1,577
+asyncio/selector_events.py,578,580,BaseSelectorEventLoop._sock_sendall,0,BaseException,base,1,0,0,
+asyncio/selector_events.py,603,604,BaseSelectorEventLoop.sock_sendto,0,"(BlockingIOError, InterruptedError)",other,0,1,0,
+asyncio/selector_events.py,622,623,BaseSelectorEventLoop._sock_sendto,0,"(BlockingIOError, InterruptedError)",other,0,0,0,
+asyncio/selector_events.py,624,625,BaseSelectorEventLoop._sock_sendto,0,"(SystemExit, KeyboardInterrupt)",other,0,0,1,625
+asyncio/selector_events.py,626,627,BaseSelectorEventLoop._sock_sendto,0,BaseException,base,1,0,0,
+asyncio/selector_events.py,660,669,BaseSelectorEventLoop._sock_connect,0,"(BlockingIOError, InterruptedError)",other,0,0,0,
+asyncio/selector_events.py,670,671,BaseSelectorEventLoop._sock_connect,0,"(SystemExit, KeyboardInterrupt)",other,0,0,1,671
+asyncio/selector_events.py,672,673,BaseSelectorEventLoop._sock_connect,0,BaseException,base,1,0,0,
+asyncio/selector_events.py,692,694,BaseSelectorEventLoop._sock_connect_cb,0,"(BlockingIOError, InterruptedError)",other,0,1,0,
+asyncio/selector_events.py,695,696,BaseSelectorEventLoop._sock_connect_cb,0,"(SystemExit, KeyboardInterrupt)",other,0,0,1,696
+asyncio/selector_events.py,697,698,BaseSelectorEventLoop._sock_connect_cb,0,BaseException,base,1,0,0,
+asyncio/selector_events.py,724,728,BaseSelectorEventLoop._sock_accept,0,"(BlockingIOError, InterruptedError)",other,0,0,0,
+asyncio/selector_events.py,729,730,BaseSelectorEventLoop._sock_accept,0,"(SystemExit, KeyboardInterrupt)",other,0,0,1,730
+asyncio/selector_events.py,731,732,BaseSelectorEventLoop._sock_accept,0,BaseException,base,1,0,0,
+asyncio/selector_events.py,784,785,_SelectorTransport.__init__,0,OSError,other,0,0,0,
+asyncio/selector_events.py,789,790,_SelectorTransport.__init__,0,socket.error,other,0,0,0,
+asyncio/selector_events.py,980,981,_SelectorSocketTransport._read_ready__get_buffer,0,"(SystemExit, KeyboardInterrupt)",other,0,0,1,981
+asyncio/selector_events.py,982,985,_SelectorSocketTransport._read_ready__get_buffer,0,BaseException,base,1,0,0,
+asyncio/selector_events.py,989,990,_SelectorSocketTransport._read_ready__get_buffer,0,"(BlockingIOError, InterruptedError)",other,0,0,0,
+asyncio/selector_events.py,991,992,_SelectorSocketTransport._read_ready__get_buffer,0,"(SystemExit, KeyboardInterrupt)",other,0,0,1,992
+asyncio/selector_events.py,993,995,_SelectorSocketTransport._read_ready__get_buffer,0,BaseException,base,1,0,0,
+asyncio/selector_events.py,1003,1004,_SelectorSocketTransport._read_ready__get_buffer,0,"(SystemExit, KeyboardInterrupt)",other,0,0,1,1004
+asyncio/selector_events.py,1005,1007,_SelectorSocketTransport._read_ready__get_buffer,0,BaseException,base,1,0,0,
+asyncio/selector_events.py,1014,1015,_SelectorSocketTransport._read_ready__data_received,0,"(BlockingIOError, InterruptedError)",other,0,0,0,
+asyncio/selector_events.py,1016,1017,_SelectorSocketTransport._read_ready__data_received,0,"(SystemExit, KeyboardInterrupt)",other,0,0,1,1017
+asyncio/selector_events.py,1018,1020,_SelectorSocketTransport._read_ready__data_received,0,BaseException,base,1,0,0,
+asyncio/selector_events.py,1028,1029,_SelectorSocketTransport._read_ready__data_received,0,"(SystemExit, KeyboardInterrupt)",other,0,0,1,1029
+asyncio/selector_events.py,1030,1032,_SelectorSocketTransport._read_ready__data_received,0,BaseException,base,1,0,0,
+asyncio/selector_events.py,1040,1041,_SelectorSocketTransport._read_ready__on_eof,0,"(SystemExit, KeyboardInterrupt)",other,0,0,1,1041
+asyncio/selector_events.py,1042,1045,_SelectorSocketTransport._read_ready__on_eof,0,BaseException,base,1,0,0,
+asyncio/selector_events.py,1076,1077,_SelectorSocketTransport.write,0,"(BlockingIOError, InterruptedError)",other,0,1,0,
+asyncio/selector_events.py,1078,1079,_SelectorSocketTransport.write,0,"(SystemExit, KeyboardInterrupt)",other,0,0,1,1079
+asyncio/selector_events.py,1080,1082,_SelectorSocketTransport.write,0,BaseException,base,1,0,0,
+asyncio/selector_events.py,1104,1105,_SelectorSocketTransport._write_sendmsg,0,"(BlockingIOError, InterruptedError)",other,0,1,0,
+asyncio/selector_events.py,1106,1107,_SelectorSocketTransport._write_sendmsg,0,"(SystemExit, KeyboardInterrupt)",other,0,0,1,1107
+asyncio/selector_events.py,1108,1113,_SelectorSocketTransport._write_sendmsg,0,BaseException,base,1,0,0,
+asyncio/selector_events.py,1146,1147,_SelectorSocketTransport._write_send,0,"(BlockingIOError, InterruptedError)",other,0,1,0,
+asyncio/selector_events.py,1148,1149,_SelectorSocketTransport._write_send,0,"(SystemExit, KeyboardInterrupt)",other,0,0,1,1149
+asyncio/selector_events.py,1150,1155,_SelectorSocketTransport._write_send,0,BaseException,base,1,0,0,
+asyncio/selector_events.py,1242,1243,_SelectorDatagramTransport._read_ready,0,"(BlockingIOError, InterruptedError)",other,0,1,0,
+asyncio/selector_events.py,1244,1245,_SelectorDatagramTransport._read_ready,0,OSError,other,0,0,0,
+asyncio/selector_events.py,1246,1247,_SelectorDatagramTransport._read_ready,0,"(SystemExit, KeyboardInterrupt)",other,0,0,1,1247
+asyncio/selector_events.py,1248,1249,_SelectorDatagramTransport._read_ready,0,BaseException,base,1,0,0,
+asyncio/selector_events.py,1280,1281,_SelectorDatagramTransport.sendto,0,"(BlockingIOError, InterruptedError)",other,0,0,0,
+asyncio/selector_events.py,1282,1284,_SelectorDatagramTransport.sendto,0,OSError,other,0,0,0,
+asyncio/selector_events.py,1285,1286,_SelectorDatagramTransport.sendto,0,"(SystemExit, KeyboardInterrupt)",other,0,0,1,1286
+asyncio/selector_events.py,1287,1290,_SelectorDatagramTransport.sendto,0,BaseException,base,1,0,0,
+asyncio/selector_events.py,1306,1309,_SelectorDatagramTransport._sendto_ready,0,"(BlockingIOError, InterruptedError)",other,0,0,0,
+asyncio/selector_events.py,1310,1312,_SelectorDatagramTransport._sendto_ready,0,OSError,other,0,0,0,
+asyncio/selector_events.py,1313,1314,_SelectorDatagramTransport._sendto_ready,0,"(SystemExit, KeyboardInterrupt)",other,0,0,1,1314
+asyncio/selector_events.py,1315,1318,_SelectorDatagramTransport._sendto_ready,0,BaseException,base,1,0,0,
+asyncio/sslproto.py,10,11,<module>,0,ImportError,other,0,0,0,
+asyncio/sslproto.py,484,486,SSLProtocol.eof_received,0,Exception,exception,1,0,1,486
+asyncio/sslproto.py,564,565,SSLProtocol._do_handshake,0,SSLAgainErrors,other,0,0,0,
+asyncio/sslproto.py,566,567,SSLProtocol._do_handshake,0,ssl.SSLError,other,0,0,0,
+asyncio/sslproto.py,584,593,SSLProtocol._on_handshake_complete,0,Exception,exception,1,0,0,
+asyncio/sslproto.py,652,653,SSLProtocol._do_shutdown,0,SSLAgainErrors,other,0,0,0,
+asyncio/sslproto.py,654,655,SSLProtocol._do_shutdown,0,ssl.SSLError,other,0,0,0,
+asyncio/sslproto.py,699,700,SSLProtocol._write_appdata,0,Exception,exception,1,0,0,
+asyncio/sslproto.py,714,715,SSLProtocol._do_write,0,SSLAgainErrors,other,0,1,0,
+asyncio/sslproto.py,746,747,SSLProtocol._do_read,0,Exception,exception,1,0,0,
+asyncio/sslproto.py,769,770,SSLProtocol._do_read__buffered,0,SSLAgainErrors,other,0,1,0,
+asyncio/sslproto.py,797,798,SSLProtocol._do_read__copied,0,SSLAgainErrors,other,0,1,0,
+asyncio/sslproto.py,816,817,SSLProtocol._call_eof_received,0,"(KeyboardInterrupt, SystemExit)",other,0,0,1,817
+asyncio/sslproto.py,818,819,SSLProtocol._call_eof_received,0,BaseException,base,1,0,0,
+asyncio/sslproto.py,829,830,SSLProtocol._control_app_writing,0,"(KeyboardInterrupt, SystemExit)",other,0,0,1,830
+asyncio/sslproto.py,831,837,SSLProtocol._control_app_writing,0,BaseException,base,1,0,0,
+asyncio/sslproto.py,842,843,SSLProtocol._control_app_writing,0,"(KeyboardInterrupt, SystemExit)",other,0,0,1,843
+asyncio/sslproto.py,844,850,SSLProtocol._control_app_writing,0,BaseException,base,1,0,0,
+asyncio/staggered.py,107,108,staggered_race.run_one_coro,0,StopIteration,other,0,0,0,
+asyncio/staggered.py,124,125,staggered_race.run_one_coro,0,"(SystemExit, KeyboardInterrupt)",other,0,0,1,125
+asyncio/staggered.py,126,128,staggered_race.run_one_coro,0,BaseException,base,1,0,0,
+asyncio/staggered.py,161,164,staggered_race,0,exceptions_mod.CancelledError,other,0,0,0,
+asyncio/streams.py,308,309,StreamReaderProtocol.__del__,0,AttributeError,other,0,1,0,
+asyncio/streams.py,513,517,StreamReader.feed_data,0,NotImplementedError,other,0,0,0,
+asyncio/streams.py,569,570,StreamReader.readline,0,exceptions.IncompleteReadError,other,0,0,0,
+asyncio/streams.py,571,577,StreamReader.readline,0,exceptions.LimitOverrunError,other,0,0,1,577
+asyncio/subprocess.py,158,162,Process._feed_stdin,0,"(BrokenPipeError, ConnectionResetError)",other,0,0,0,
+asyncio/taskgroups.py,125,136,TaskGroup._aexit,0,exceptions.CancelledError,other,0,0,0,
+asyncio/tasks.py,60,63,all_tasks,0,RuntimeError,other,0,0,1,63
+asyncio/tasks.py,74,78,_set_task_name,0,AttributeError,other,0,0,0,
+asyncio/tasks.py,317,323,Task.__step_run_and_handle_result,0,StopIteration,other,0,0,0,
+asyncio/tasks.py,324,327,Task.__step_run_and_handle_result,0,exceptions.CancelledError,other,0,0,0,
+asyncio/tasks.py,328,330,Task.__step_run_and_handle_result,0,"(KeyboardInterrupt, SystemExit)",other,0,0,1,330
+asyncio/tasks.py,331,332,Task.__step_run_and_handle_result,0,BaseException,base,1,0,0,
+asyncio/tasks.py,386,388,Task.__wakeup,0,BaseException,base,1,0,0,
+asyncio/tasks.py,405,406,<module>,0,ImportError,other,0,1,0,
+asyncio/tasks.py,516,517,wait_for,0,exceptions.CancelledError,other,0,0,1,517
+asyncio/tasks.py,696,699,ensure_future,0,RuntimeError,other,0,0,1,699
+asyncio/tasks.py,943,944,run_coroutine_threadsafe.callback,0,"(SystemExit, KeyboardInterrupt)",other,0,0,1,944
+asyncio/tasks.py,945,948,run_coroutine_threadsafe.callback,0,BaseException,base,1,0,1,948
+asyncio/tasks.py,1055,1056,<module>,0,ImportError,other,0,1,0,
+asyncio/transports.py,285,286,_FlowControlMixin._maybe_pause_protocol,0,"(SystemExit, KeyboardInterrupt)",other,0,0,1,286
+asyncio/transports.py,287,293,_FlowControlMixin._maybe_pause_protocol,0,BaseException,base,1,0,0,
+asyncio/transports.py,301,302,_FlowControlMixin._maybe_resume_protocol,0,"(SystemExit, KeyboardInterrupt)",other,0,0,1,302
+asyncio/transports.py,303,309,_FlowControlMixin._maybe_resume_protocol,0,BaseException,base,1,0,0,
+asyncio/trsock.py,42,43,TransportSocket.__repr__,0,socket.error,other,0,1,0,
+asyncio/trsock.py,48,49,TransportSocket.__repr__,0,socket.error,other,0,1,0,
+asyncio/unix_events.py,50,54,waitstatus_to_exitcode,0,ValueError,other,0,0,0,
+asyncio/unix_events.py,106,107,_UnixSelectorEventLoop.add_signal_handler,0,"(ValueError, OSError)",other,0,0,1,107
+asyncio/unix_events.py,120,131,_UnixSelectorEventLoop.add_signal_handler,0,OSError,other,0,0,1,129 131
+asyncio/unix_events.py,125,126,_UnixSelectorEventLoop.add_signal_handler,0,"(ValueError, OSError)",other,0,0,0,
+asyncio/unix_events.py,151,152,_UnixSelectorEventLoop.remove_signal_handler,0,KeyError,other,0,0,0,
+asyncio/unix_events.py,161,165,_UnixSelectorEventLoop.remove_signal_handler,0,OSError,other,0,0,1,163 165
+asyncio/unix_events.py,170,171,_UnixSelectorEventLoop.remove_signal_handler,0,"(ValueError, OSError)",other,0,0,0,
+asyncio/unix_events.py,219,220,_UnixSelectorEventLoop._make_subprocess_transport,0,"(SystemExit, KeyboardInterrupt)",other,0,0,1,220
+asyncio/unix_events.py,221,224,_UnixSelectorEventLoop._make_subprocess_transport,0,BaseException,base,1,0,1,224
+asyncio/unix_events.py,262,264,_UnixSelectorEventLoop.create_unix_connection,0,<bare>,bare,1,0,1,264
+asyncio/unix_events.py,311,312,_UnixSelectorEventLoop.create_unix_server,0,FileNotFoundError,other,0,1,0,
+asyncio/unix_events.py,313,316,_UnixSelectorEventLoop.create_unix_server,0,OSError,other,0,0,0,
+asyncio/unix_events.py,320,328,_UnixSelectorEventLoop.create_unix_server,0,OSError,other,0,0,1,326 328
+asyncio/unix_events.py,329,331,_UnixSelectorEventLoop.create_unix_server,0,<bare>,bare,1,0,1,331
+asyncio/unix_events.py,357,359,_UnixSelectorEventLoop._sock_sendfile_native,0,AttributeError,other,0,0,1,358
+asyncio/unix_events.py,362,363,_UnixSelectorEventLoop._sock_sendfile_native,0,"(AttributeError, io.UnsupportedOperation)",other,0,0,1,363
+asyncio/unix_events.py,366,367,_UnixSelectorEventLoop._sock_sendfile_native,0,OSError,other,0,0,1,367
+asyncio/unix_events.py,398,403,_UnixSelectorEventLoop._sock_sendfile_native_impl,0,"(BlockingIOError, InterruptedError)",other,0,0,0,
+asyncio/unix_events.py,404,427,_UnixSelectorEventLoop._sock_sendfile_native_impl,0,OSError,other,0,0,0,
+asyncio/unix_events.py,428,429,_UnixSelectorEventLoop._sock_sendfile_native_impl,0,"(SystemExit, KeyboardInterrupt)",other,0,0,1,429
+asyncio/unix_events.py,430,432,_UnixSelectorEventLoop._sock_sendfile_native_impl,0,BaseException,base,1,0,0,
+asyncio/unix_events.py,526,527,_UnixReadPipeTransport._read_ready,0,"(BlockingIOError, InterruptedError)",other,0,1,0,
+asyncio/unix_events.py,528,529,_UnixReadPipeTransport._read_ready,0,OSError,other,0,0,0,
+asyncio/unix_events.py,698,699,_UnixWritePipeTransport.write,0,"(BlockingIOError, InterruptedError)",other,0,0,0,
+asyncio/unix_events.py,700,701,_UnixWritePipeTransport.write,0,"(SystemExit, KeyboardInterrupt)",other,0,0,1,701
+asyncio/unix_events.py,702,705,_UnixWritePipeTransport.write,0,BaseException,base,1,0,0,
+asyncio/unix_events.py,720,721,_UnixWritePipeTransport._write_ready,0,"(BlockingIOError, InterruptedError)",other,0,1,0,
+asyncio/unix_events.py,722,723,_UnixWritePipeTransport._write_ready,0,"(SystemExit, KeyboardInterrupt)",other,0,0,1,723
+asyncio/unix_events.py,724,730,_UnixWritePipeTransport._write_ready,0,BaseException,base,1,0,0,
+asyncio/unix_events.py,956,963,PidfdChildWatcher._do_wait,0,ChildProcessError,other,0,0,0,
+asyncio/unix_events.py,1018,1019,BaseChildWatcher._sig_chld,0,"(SystemExit, KeyboardInterrupt)",other,0,0,1,1019
+asyncio/unix_events.py,1020,1027,BaseChildWatcher._sig_chld,0,BaseException,base,1,0,0,
+asyncio/unix_events.py,1068,1069,SafeChildWatcher.remove_child_handler,0,KeyError,other,0,0,0,
+asyncio/unix_events.py,1081,1088,SafeChildWatcher._do_waitpid,0,ChildProcessError,other,0,0,0,
+asyncio/unix_events.py,1101,1106,SafeChildWatcher._do_waitpid,0,KeyError,other,0,0,0,
+asyncio/unix_events.py,1162,1165,FastChildWatcher.add_child_handler,0,KeyError,other,0,0,0,
+asyncio/unix_events.py,1174,1175,FastChildWatcher.remove_child_handler,0,KeyError,other,0,0,0,
+asyncio/unix_events.py,1183,1185,FastChildWatcher._do_waitpid_all,0,ChildProcessError,other,0,0,0,
+asyncio/unix_events.py,1196,1206,FastChildWatcher._do_waitpid_all,0,KeyError,other,0,0,0,
+asyncio/unix_events.py,1279,1280,MultiLoopChildWatcher.remove_child_handler,0,KeyError,other,0,0,0,
+asyncio/unix_events.py,1308,1316,MultiLoopChildWatcher._do_waitpid,0,ChildProcessError,other,0,0,0,
+asyncio/unix_events.py,1326,1330,MultiLoopChildWatcher._do_waitpid,0,KeyError,other,0,0,0,
+asyncio/unix_events.py,1343,1344,MultiLoopChildWatcher._sig_chld,0,"(SystemExit, KeyboardInterrupt)",other,0,0,1,1344
+asyncio/unix_events.py,1345,1346,MultiLoopChildWatcher._sig_chld,0,BaseException,base,1,0,0,
+asyncio/unix_events.py,1409,1416,ThreadedChildWatcher._do_waitpid,0,ChildProcessError,other,0,0,0,
+asyncio/unix_events.py,1436,1438,can_use_pidfd,0,OSError,other,0,0,0,
+asyncio/windows_events.py,73,81,_OverlappedFuture._cancel_overlapped,0,OSError,other,0,0,0,
+asyncio/windows_events.py,143,153,_BaseWaitHandleFuture._unregister_wait,0,OSError,other,0,0,0,
+asyncio/windows_events.py,230,240,_WaitHandleFuture._unregister_wait,0,OSError,other,0,0,0,
+asyncio/windows_events.py,370,373,ProactorEventLoop.start_serving_pipe.loop_accept_pipe,0,BrokenPipeError,other,0,0,0,
+asyncio/windows_events.py,374,385,ProactorEventLoop.start_serving_pipe.loop_accept_pipe,0,OSError,other,0,0,0,
+asyncio/windows_events.py,386,388,ProactorEventLoop.start_serving_pipe.loop_accept_pipe,0,exceptions.CancelledError,other,0,0,0,
+asyncio/windows_events.py,406,407,ProactorEventLoop._make_subprocess_transport,0,"(SystemExit, KeyboardInterrupt)",other,0,0,1,407
+asyncio/windows_events.py,408,411,ProactorEventLoop._make_subprocess_transport,0,BaseException,base,1,0,1,411
+asyncio/windows_events.py,463,468,IocpProactor.finish_socket_func,0,OSError,other,0,0,1,466 468
+asyncio/windows_events.py,474,480,IocpProactor._finish_recvfrom,0,OSError,other,0,0,1,480
+asyncio/windows_events.py,490,491,IocpProactor.recv,0,BrokenPipeError,other,0,0,0,
+asyncio/windows_events.py,503,504,IocpProactor.recv_into,0,BrokenPipeError,other,0,0,0,
+asyncio/windows_events.py,513,514,IocpProactor.recvfrom,0,BrokenPipeError,other,0,0,0,
+asyncio/windows_events.py,524,525,IocpProactor.recvfrom_into,0,BrokenPipeError,other,0,0,0,
+asyncio/windows_events.py,567,569,IocpProactor.accept.accept_coro,0,exceptions.CancelledError,other,0,0,1,569
+asyncio/windows_events.py,589,594,IocpProactor.connect,0,OSError,other,0,0,1,591 594
+asyncio/windows_events.py,645,647,IocpProactor.connect_pipe,0,OSError,other,0,0,1,647
+asyncio/windows_events.py,730,731,IocpProactor._register,0,OSError,other,0,0,0,
+asyncio/windows_events.py,782,795,IocpProactor._poll,0,KeyError,other,0,0,0,
+asyncio/windows_events.py,804,806,IocpProactor._poll,0,OSError,other,0,0,0,
+asyncio/windows_events.py,840,849,IocpProactor.close,0,OSError,other,0,0,0,
+asyncio/windows_utils.py,70,75,pipe,0,<bare>,bare,1,0,1,75
+asyncio/windows_utils.py,155,159,Popen.__init__,0,<bare>,bare,1,0,1,159
+concurrent/futures/_base.py,341,342,Future._invoke_callbacks,0,Exception,exception,1,0,0,
+concurrent/futures/_base.py,425,426,Future.add_done_callback,0,Exception,exception,1,0,0,
+concurrent/futures/process.py,222,225,_sendback_result,0,BaseException,base,1,0,0,
+concurrent/futures/process.py,244,248,_process_worker,0,BaseException,base,1,0,0,
+concurrent/futures/process.py,265,268,_process_worker,0,BaseException,base,1,0,0,
+concurrent/futures/process.py,347,350,_ExecutorManagerThread.run,0,BaseException,base,1,0,0,
+concurrent/futures/process.py,399,400,_ExecutorManagerThread.add_call_item_to_queue,0,queue.Empty,other,0,0,0,
+concurrent/futures/process.py,434,435,_ExecutorManagerThread.wait_result_broken_or_wakeup,0,BaseException,base,1,0,0,
+concurrent/futures/process.py,504,509,_ExecutorManagerThread._terminate_broken,0,_base.InvalidStateError,other,0,1,0,
+concurrent/futures/process.py,548,549,_ExecutorManagerThread.flag_executor_shutting_down,0,queue.Empty,other,0,0,0,
+concurrent/futures/process.py,565,566,_ExecutorManagerThread.shutdown_workers,0,queue.Full,other,0,0,0,
+concurrent/futures/process.py,606,611,_check_system_limits,0,ImportError,other,0,0,1,611
+concurrent/futures/process.py,614,616,_check_system_limits,0,"(AttributeError, ValueError)",other,0,0,0,
+concurrent/futures/thread.py,60,63,_WorkItem.run,0,BaseException,base,1,0,0,
+concurrent/futures/thread.py,74,79,_worker,0,BaseException,base,1,0,0,
+concurrent/futures/thread.py,84,90,_worker,0,queue.Empty,other,0,0,0,
+concurrent/futures/thread.py,112,113,_worker,0,BaseException,base,1,0,0,
+concurrent/futures/thread.py,215,216,ThreadPoolExecutor._initializer_failed,0,queue.Empty,other,0,0,0,
+concurrent/futures/thread.py,229,230,ThreadPoolExecutor.shutdown,0,queue.Empty,other,0,0,0,
+email/_encoded_words.py,110,136,decode_b,0,binascii.Error,other,0,0,0,
+email/_encoded_words.py,121,136,decode_b,0,binascii.Error,other,0,0,0,
+email/_encoded_words.py,130,136,decode_b,0,binascii.Error,other,0,0,0,
+email/_encoded_words.py,182,185,decode,0,UnicodeDecodeError,other,0,0,0,
+email/_encoded_words.py,186,190,decode,0,"(LookupError, UnicodeEncodeError)",other,0,0,0,
+email/_header_value_parser.py,798,802,MimeParameters.params,0,UnicodeEncodeError,other,0,0,0,
+email/_header_value_parser.py,806,811,MimeParameters.params,0,"(LookupError, UnicodeEncodeError)",other,0,0,0,
+email/_header_value_parser.py,1089,1091,get_encoded_word,0,"(ValueError, KeyError)",other,0,0,1,1090
+email/_header_value_parser.py,1144,1145,get_unstructured,0,_InvalidEwError,other,0,0,0,
+email/_header_value_parser.py,1146,1149,get_unstructured,0,errors.HeaderParseError,other,0,1,0,
+email/_header_value_parser.py,1251,1252,get_bare_quoted_string,0,errors.HeaderParseError,other,0,0,0,
+email/_header_value_parser.py,1340,1343,get_atom,0,errors.HeaderParseError,other,0,0,0,
+email/_header_value_parser.py,1384,1387,get_dot_atom,0,errors.HeaderParseError,other,0,0,0,
+email/_header_value_parser.py,1446,1448,get_phrase,0,errors.HeaderParseError,other,0,0,0,
+email/_header_value_parser.py,1458,1464,get_phrase,0,errors.HeaderParseError,other,0,0,1,1464
+email/_header_value_parser.py,1481,1487,get_local_part,0,errors.HeaderParseError,other,0,0,0,
+email/_header_value_parser.py,1484,1487,get_local_part,0,errors.HeaderParseError,other,0,0,1,1486
+email/_header_value_parser.py,1502,1504,get_local_part,0,UnicodeEncodeError,other,0,0,0,
+email/_header_value_parser.py,1535,1538,get_obs_local_part,0,errors.HeaderParseError,other,0,0,1,1537
+email/_header_value_parser.py,1646,1647,get_domain,0,errors.HeaderParseError,other,0,0,0,
+email/_header_value_parser.py,1747,1756,get_angle_addr,0,errors.HeaderParseError,other,0,0,0,
+email/_header_value_parser.py,1752,1754,get_angle_addr,0,errors.HeaderParseError,other,0,0,1,1753
+email/_header_value_parser.py,1829,1834,get_mailbox,0,errors.HeaderParseError,other,0,0,0,
+email/_header_value_parser.py,1832,1834,get_mailbox,0,errors.HeaderParseError,other,0,0,1,1833
+email/_header_value_parser.py,1876,1900,get_mailbox_list,0,errors.HeaderParseError,other,0,0,0,
+email/_header_value_parser.py,2003,2008,get_address,0,errors.HeaderParseError,other,0,0,0,
+email/_header_value_parser.py,2006,2008,get_address,0,errors.HeaderParseError,other,0,0,1,2007
+email/_header_value_parser.py,2027,2051,get_address_list,0,errors.HeaderParseError,other,0,0,0,
+email/_header_value_parser.py,2107,2116,get_msg_id,0,errors.HeaderParseError,other,0,0,0,
+email/_header_value_parser.py,2113,2116,get_msg_id,0,errors.HeaderParseError,other,0,0,1,2114
+email/_header_value_parser.py,2133,2144,get_msg_id,0,errors.HeaderParseError,other,0,0,0,
+email/_header_value_parser.py,2136,2144,get_msg_id,0,errors.HeaderParseError,other,0,0,0,
+email/_header_value_parser.py,2141,2144,get_msg_id,0,errors.HeaderParseError,other,0,0,1,2142
+email/_header_value_parser.py,2165,2169,parse_message_id,0,errors.HeaderParseError,other,0,0,0,
+email/_header_value_parser.py,2471,2472,get_parameter,0,errors.HeaderParseError,other,0,1,0,
+email/_header_value_parser.py,2505,2506,get_parameter,0,<bare>,bare,1,1,0,
+email/_header_value_parser.py,2607,2625,parse_mime_parameters,0,errors.HeaderParseError,other,0,0,0,
+email/_header_value_parser.py,2671,2675,parse_content_type_header,0,errors.HeaderParseError,other,0,0,0,
+email/_header_value_parser.py,2690,2694,parse_content_type_header,0,errors.HeaderParseError,other,0,0,0,
+email/_header_value_parser.py,2724,2728,parse_content_disposition_header,0,errors.HeaderParseError,other,0,0,0,
+email/_header_value_parser.py,2755,2757,parse_content_transfer_encoding_header,0,errors.HeaderParseError,other,0,0,0,
+email/_header_value_parser.py,2831,2839,_refold_parse_tree,0,UnicodeEncodeError,other,0,0,0,
+email/_header_value_parser.py,3063,3069,_fold_mime_parameters,0,UnicodeEncodeError,other,0,0,0,
+email/_parseaddr.py,145,146,_parsedate_tz,0,ValueError,other,0,0,0,
+email/_parseaddr.py,166,167,_parsedate_tz,0,ValueError,other,0,1,0,
+email/charset.py,216,217,Charset.__init__,0,UnicodeError,other,0,0,1,217
+email/contentmanager.py,109,111,_prepare_set,0,email.errors.HeaderDefect,other,0,0,1,110
+email/contentmanager.py,154,155,_encode_text,0,UnicodeDecodeError,other,0,1,0,
+email/encoders.py,58,59,encode_7or8bit,0,UnicodeError,other,0,0,0,
+email/feedparser.py,157,159,FeedParser.__init__,0,TypeError,other,0,0,0,
+email/feedparser.py,179,180,FeedParser._call_parse,0,StopIteration,other,0,1,0,
+email/header.py,125,126,decode_header,0,binascii.Error,other,0,0,1,126
+email/header.py,298,301,Header.append,0,UnicodeEncodeError,other,0,0,1,300
+email/header.py,459,461,_ValueFormatter.feed,0,IndexError,other,0,0,0,
+email/header.py,466,468,_ValueFormatter.feed,0,IndexError,other,0,0,0,
+email/headerregistry.py,304,308,DateHeader.parse,0,ValueError,other,0,0,0,
+email/message.py,60,63,_formatparam,0,UnicodeEncodeError,other,0,0,0,
+email/message.py,119,120,_decode_uu,0,ValueError,other,0,0,0,
+email/message.py,132,135,_decode_uu,0,binascii.Error,other,0,0,0,
+email/message.py,245,247,Message.attach,0,AttributeError,other,0,0,1,246
+email/message.py,308,309,Message.get_payload,0,LookupError,other,0,0,0,
+email/message.py,310,311,Message.get_payload,0,UnicodeEncodeError,other,0,1,0,
+email/message.py,316,321,Message.get_payload,0,UnicodeEncodeError,other,0,0,0,
+email/message.py,334,336,Message.get_payload,0,ValueError,other,0,0,0,
+email/message.py,395,406,Message.set_charset,0,TypeError,other,0,0,0,
+email/message.py,403,404,Message.set_charset,0,UnicodeError,other,0,0,0,
+email/message.py,679,682,Message._get_params_preserve,0,ValueError,other,0,0,0,
+email/message.py,943,944,Message.get_content_charset,0,"(LookupError, UnicodeError)",other,0,0,0,
+email/message.py,948,949,Message.get_content_charset,0,UnicodeError,other,0,0,0,
+email/message.py,1092,1094,MIMEPart.iter_attachments,0,AttributeError,other,0,0,0,
+email/mime/text.py,34,35,MIMEText.__init__,0,UnicodeEncodeError,other,0,0,0,
+email/utils.py,60,61,_has_surrogates,0,UnicodeEncodeError,other,0,0,0,
+email/utils.py,96,100,formataddr,0,UnicodeEncodeError,other,0,0,0,
+email/utils.py,456,458,collapse_rfc2231_value,0,LookupError,other,0,0,0,
+http/client.py,177,185,_encode,0,UnicodeEncodeError,other,0,0,1,178
+http/client.py,316,322,HTTPResponse._read_status,0,ValueError,other,0,0,0,
+http/client.py,320,322,HTTPResponse._read_status,0,ValueError,other,0,0,0,
+http/client.py,332,333,HTTPResponse._read_status,0,ValueError,other,0,0,1,333
+http/client.py,389,390,HTTPResponse.begin,0,ValueError,other,0,0,0,
+http/client.py,511,513,HTTPResponse.read,0,IncompleteRead,other,0,0,1,513
+http/client.py,562,566,HTTPResponse._read_next_chunk_size,0,ValueError,other,0,0,1,566
+http/client.py,604,605,HTTPResponse._get_chunk_left,0,ValueError,other,0,0,1,605
+http/client.py,632,633,HTTPResponse._read_chunked,0,IncompleteRead,other,0,0,1,633
+http/client.py,656,657,HTTPResponse._readinto_chunked,0,IncompleteRead,other,0,0,1,657
+http/client.py,758,759,HTTPResponse._peek_chunked,0,IncompleteRead,other,0,0,0,
+http/client.py,898,899,HTTPConnection._get_content_length,0,TypeError,other,0,1,0,
+http/client.py,972,976,HTTPConnection._get_hostport,0,ValueError,other,0,0,1,976
+http/client.py,1056,1058,HTTPConnection.connect,0,OSError,other,0,0,1,1058
+http/client.py,1106,1112,HTTPConnection.send,0,TypeError,other,0,0,1,1111
+http/client.py,1158,1164,HTTPConnection._send_output,0,TypeError,other,0,0,0,
+http/client.py,1161,1164,HTTPConnection._send_output,0,TypeError,other,0,0,1,1162
+http/client.py,1262,1263,HTTPConnection.putrequest,0,UnicodeEncodeError,other,0,0,0,
+http/client.py,1275,1276,HTTPConnection.putrequest,0,UnicodeEncodeError,other,0,0,0,
+http/client.py,1479,1481,HTTPConnection.getresponse,0,ConnectionError,other,0,0,1,1481
+http/client.py,1493,1495,HTTPConnection.getresponse,0,<bare>,bare,1,0,1,1495
+http/client.py,1499,1500,<module>,0,ImportError,other,0,1,0,
+http/cookiejar.py,159,168,_str2time,0,ValueError,other,0,0,0,
+http/cookiejar.py,163,164,_str2time,0,ValueError,other,0,0,0,
+http/cookiejar.py,664,666,request_port,0,ValueError,other,0,0,0,
+http/cookiejar.py,1085,1087,DefaultCookiePolicy.set_ok_port,0,ValueError,other,0,0,0,
+http/cookiejar.py,1233,1234,deepvalues,0,AttributeError,other,0,1,0,
+http/cookiejar.py,1458,1462,CookieJar._normalized_cookie_tuples,0,ValueError,other,0,0,0,
+http/cookiejar.py,1501,1502,CookieJar._cookie_from_cookie_tuple,0,ValueError,other,0,0,0,
+http/cookiejar.py,1560,1561,CookieJar._cookie_from_cookie_tuple,0,KeyError,other,0,1,0,
+http/cookiejar.py,1619,1621,CookieJar.make_cookies,0,Exception,exception,1,0,0,
+http/cookiejar.py,1628,1630,CookieJar.make_cookies,0,Exception,exception,1,0,0,
+http/cookiejar.py,1823,1825,FileCookieJar.revert,0,OSError,other,0,0,1,1825
+http/cookiejar.py,1972,1973,LWPCookieJar._really_load,0,OSError,other,0,0,1,1973
+http/cookiejar.py,1974,1977,LWPCookieJar._really_load,0,Exception,exception,1,0,1,1976
+http/cookiejar.py,2075,2076,MozillaCookieJar._really_load,0,OSError,other,0,0,1,2076
+http/cookiejar.py,2077,2080,MozillaCookieJar._really_load,0,Exception,exception,1,0,1,2079
+http/server.py,312,316,BaseHTTPRequestHandler.parse_request,0,"(ValueError, IndexError)",other,0,0,0,
+http/server.py,352,357,BaseHTTPRequestHandler.parse_request,0,http.client.LineTooLong,other,0,0,0,
+http/server.py,358,364,BaseHTTPRequestHandler.parse_request,0,http.client.HTTPException,other,0,0,0,
+http/server.py,430,434,BaseHTTPRequestHandler.handle_one_request,0,TimeoutError,other,0,0,0,
+http/server.py,464,465,BaseHTTPRequestHandler.send_error,0,KeyError,other,0,0,0,
+http/server.py,736,738,SimpleHTTPRequestHandler.send_head,0,OSError,other,0,0,0,
+http/server.py,749,751,SimpleHTTPRequestHandler.send_head,0,"(TypeError, IndexError, OverflowError, ValueError)",other,0,1,0,
+http/server.py,777,779,SimpleHTTPRequestHandler.send_head,0,<bare>,bare,1,0,1,779
+http/server.py,791,795,SimpleHTTPRequestHandler.list_directory,0,OSError,other,0,0,0,
+http/server.py,801,802,SimpleHTTPRequestHandler.list_directory,0,UnicodeDecodeError,other,0,0,0,
+http/server.py,853,854,SimpleHTTPRequestHandler.translate_path,0,UnicodeDecodeError,other,0,0,0,
+http/server.py,969,970,nobody_uid,0,ImportError,other,0,0,0,
+http/server.py,973,974,nobody_uid,0,KeyError,other,0,0,0,
+http/server.py,1131,1132,CGIHTTPRequestHandler.run_cgi,0,"(binascii.Error, UnicodeError)",other,0,1,0,
+http/server.py,1192,1193,CGIHTTPRequestHandler.run_cgi,0,OSError,other,0,1,0,
+http/server.py,1197,1199,CGIHTTPRequestHandler.run_cgi,0,<bare>,bare,1,0,0,
+http/server.py,1216,1217,CGIHTTPRequestHandler.run_cgi,0,"(TypeError, ValueError)",other,0,0,0,
+http/server.py,1235,1236,CGIHTTPRequestHandler.run_cgi,0,TimeoutError,other,0,0,0,
+http/server.py,1285,1287,test,0,KeyboardInterrupt,other,0,0,0,
+logging/__init__.py,176,177,currentframe,0,Exception,exception,1,0,0,
+logging/__init__.py,334,336,LogRecord.__init__,0,"(TypeError, ValueError, AttributeError)",other,0,0,0,
+logging/__init__.py,363,364,LogRecord.__init__,0,Exception,exception,1,1,0,
+logging/__init__.py,376,377,LogRecord.__init__,0,Exception,exception,1,1,0,
+logging/__init__.py,465,466,PercentStyle.format,0,KeyError,other,0,0,1,466
+logging/__init__.py,497,498,StrFormatStyle.validate,0,ValueError,other,0,0,1,498
+logging/__init__.py,887,888,_removeHandlerRef,0,ValueError,other,0,1,0,
+logging/__init__.py,1101,1102,Handler.handleError,0,RecursionError,other,0,0,1,1102
+logging/__init__.py,1103,1107,Handler.handleError,0,Exception,exception,1,0,0,
+logging/__init__.py,1108,1109,Handler.handleError,0,OSError,other,0,1,0,
+logging/__init__.py,1165,1166,StreamHandler.emit,0,RecursionError,other,0,0,1,1166
+logging/__init__.py,1167,1168,StreamHandler.emit,0,Exception,exception,1,0,0,
+logging/__init__.py,1673,1674,Logger._log,0,ValueError,other,0,0,0,
+logging/__init__.py,1799,1810,Logger.isEnabledFor,0,KeyError,other,0,0,0,
+logging/__init__.py,2266,2271,shutdown,0,"(OSError, ValueError)",other,0,1,0,
+logging/__init__.py,2274,2276,shutdown,0,<bare>,bare,1,0,1,2276
+logging/config.py,80,81,fileConfig,0,configparser.ParsingError,other,0,0,1,81
+logging/config.py,106,108,_resolve,0,AttributeError,other,0,0,0,
+logging/config.py,158,159,_install_handlers,0,"(AttributeError, NameError)",other,0,0,0,
+logging/config.py,409,411,BaseConfigurator.resolve,0,AttributeError,other,0,0,0,
+logging/config.py,413,415,BaseConfigurator.resolve,0,ImportError,other,0,0,1,415
+logging/config.py,445,446,BaseConfigurator.cfg_convert,0,TypeError,other,0,0,0,
+logging/config.py,561,563,DictConfigurator.configure,0,Exception,exception,1,0,1,562
+logging/config.py,568,570,DictConfigurator.configure,0,Exception,exception,1,0,1,569
+logging/config.py,575,577,DictConfigurator.configure,0,Exception,exception,1,0,1,576
+logging/config.py,589,591,DictConfigurator.configure,0,Exception,exception,1,0,1,590
+logging/config.py,597,599,DictConfigurator.configure,0,Exception,exception,1,0,1,598
+logging/config.py,611,616,DictConfigurator.configure,0,Exception,exception,1,0,1,615
+logging/config.py,624,626,DictConfigurator.configure,0,Exception,exception,1,0,1,625
+logging/config.py,663,665,DictConfigurator.configure,0,Exception,exception,1,0,1,664
+logging/config.py,688,690,DictConfigurator.configure,0,Exception,exception,1,0,1,689
+logging/config.py,700,709,DictConfigurator.configure_formatter,0,TypeError,other,0,0,1,702
+logging/config.py,757,758,DictConfigurator.add_filters,0,Exception,exception,1,0,1,758
+logging/config.py,782,784,DictConfigurator.configure_handler,0,Exception,exception,1,0,1,783
+logging/config.py,810,811,DictConfigurator.configure_handler,0,Exception,exception,1,0,1,811
+logging/config.py,861,862,DictConfigurator.configure_handler,0,Exception,exception,1,0,1,862
+logging/config.py,877,885,DictConfigurator.configure_handler,0,TypeError,other,0,0,1,879
+logging/config.py,903,904,DictConfigurator.add_handlers,0,Exception,exception,1,0,1,904
+logging/config.py,997,1004,listen.ConfigStreamHandler.handle,0,Exception,exception,1,0,0,
+logging/config.py,1003,1004,listen.ConfigStreamHandler.handle,0,Exception,exception,1,0,0,
+logging/config.py,1007,1009,listen.ConfigStreamHandler.handle,0,OSError,other,0,0,1,1009
+logging/handlers.py,76,77,BaseRotatingHandler.emit,0,Exception,exception,1,0,0,
+logging/handlers.py,504,505,WatchedFileHandler.reopenIfNeeded,0,FileNotFoundError,other,0,0,0,
+logging/handlers.py,578,580,SocketHandler.makeSocket,0,OSError,other,0,0,1,580
+logging/handlers.py,601,609,SocketHandler.createSocket,0,OSError,other,0,0,0,
+logging/handlers.py,626,628,SocketHandler.send,0,OSError,other,0,0,0,
+logging/handlers.py,678,679,SocketHandler.emit,0,Exception,exception,1,0,0,
+logging/handlers.py,875,888,SysLogHandler._connect_unixsocket,0,OSError,other,0,0,1,879
+logging/handlers.py,886,888,SysLogHandler._connect_unixsocket,0,OSError,other,0,0,1,888
+logging/handlers.py,909,910,SysLogHandler.createSocket,0,OSError,other,0,1,0,
+logging/handlers.py,927,930,SysLogHandler.createSocket,0,OSError,other,0,0,0,
+logging/handlers.py,1005,1008,SysLogHandler.emit,0,OSError,other,0,0,0,
+logging/handlers.py,1013,1014,SysLogHandler.emit,0,Exception,exception,1,0,0,
+logging/handlers.py,1092,1093,SMTPHandler.emit,0,IndexError,other,0,0,0,
+logging/handlers.py,1097,1098,SMTPHandler.emit,0,IndexError,other,0,0,0,
+logging/handlers.py,1109,1110,SMTPHandler.emit,0,Exception,exception,1,0,0,
+logging/handlers.py,1139,1143,NTEventLogHandler.__init__,0,Exception,exception,1,0,1,1143
+logging/handlers.py,1152,1155,NTEventLogHandler.__init__,0,ImportError,other,0,0,0,
+logging/handlers.py,1203,1204,NTEventLogHandler.emit,0,Exception,exception,1,0,0,
+logging/handlers.py,1306,1307,HTTPHandler.emit,0,Exception,exception,1,0,0,
+logging/handlers.py,1513,1514,QueueHandler.emit,0,Exception,exception,1,0,0,
+logging/handlers.py,1601,1602,QueueListener._monitor,0,queue.Empty,other,0,0,0,
+multiprocessing/connection.py,33,36,<module>,0,ImportError,other,0,0,1,35
+multiprocessing/connection.py,296,298,PipeConnection._send_bytes,0,<bare>,bare,1,0,1,298
+multiprocessing/connection.py,324,326,PipeConnection._recv_bytes,0,<bare>,bare,1,0,1,326
+multiprocessing/connection.py,335,339,PipeConnection._recv_bytes,0,OSError,other,0,0,1,337 339
+multiprocessing/connection.py,611,613,SocketListener.__init__,0,OSError,other,0,0,1,613
+multiprocessing/connection.py,688,690,PipeListener.accept,0,OSError,other,0,0,1,690
+multiprocessing/connection.py,697,700,PipeListener.accept,0,<bare>,bare,1,0,1,700
+multiprocessing/connection.py,725,728,PipeClient,0,OSError,other,0,0,1,728
+multiprocessing/connection.py,893,897,_create_response,0,ValueError,other,0,0,0,
+multiprocessing/connection.py,918,919,_verify_challenge,0,ValueError,other,0,0,1,919
+multiprocessing/connection.py,942,944,deliver_challenge,0,AuthenticationError,other,0,0,1,944
+multiprocessing/connection.py,1055,1056,wait,0,AttributeError,other,0,0,0,
+multiprocessing/connection.py,1061,1064,wait,0,OSError,other,0,0,1,1064
+multiprocessing/connection.py,1077,1078,wait,0,OSError,other,0,0,0,
+multiprocessing/connection.py,1094,1097,wait,0,OSError,other,0,0,1,1097
+multiprocessing/context.py,192,193,BaseContext.get_context,0,KeyError,other,0,0,1,193
+multiprocessing/forkserver.py,97,100,ForkServer.connect_to_new_process,0,<bare>,bare,1,0,1,100
+multiprocessing/forkserver.py,154,156,ForkServer.ensure_running,0,<bare>,bare,1,0,1,156
+multiprocessing/forkserver.py,181,182,main,0,ImportError,other,0,1,0,
+multiprocessing/forkserver.py,236,237,main,0,ChildProcessError,other,0,0,0,
+multiprocessing/forkserver.py,247,249,main,0,BrokenPipeError,other,0,1,0,
+multiprocessing/forkserver.py,279,281,main,0,Exception,exception,1,0,0,
+multiprocessing/forkserver.py,288,290,main,0,BrokenPipeError,other,0,1,0,
+multiprocessing/forkserver.py,296,298,main,0,OSError,other,0,0,1,298
+multiprocessing/heap.py,211,212,Heap._add_free_block,0,KeyError,other,0,1,0,
+multiprocessing/heap.py,218,219,Heap._add_free_block,0,KeyError,other,0,1,0,
+multiprocessing/heap.py,228,230,Heap._add_free_block,0,KeyError,other,0,0,0,
+multiprocessing/heap.py,263,264,Heap._free_pending_blocks,0,IndexError,other,0,0,0,
+multiprocessing/managers.py,37,38,<module>,0,ImportError,other,0,0,0,
+multiprocessing/managers.py,177,178,Server.serve_forever,0,"(KeyboardInterrupt, SystemExit)",other,0,1,0,
+multiprocessing/managers.py,190,191,Server.accepter,0,OSError,other,0,0,0,
+multiprocessing/managers.py,205,206,Server._handle_request,0,Exception,exception,1,0,0,
+multiprocessing/managers.py,210,211,Server._handle_request,0,Exception,exception,1,0,0,
+multiprocessing/managers.py,217,224,Server._handle_request,0,Exception,exception,1,0,0,
+multiprocessing/managers.py,220,221,Server._handle_request,0,Exception,exception,1,1,0,
+multiprocessing/managers.py,232,234,Server.handle_request,0,SystemExit,other,0,1,0,
+multiprocessing/managers.py,257,262,Server.serve_client,0,KeyError,other,0,0,0,
+multiprocessing/managers.py,261,262,Server.serve_client,0,KeyError,other,0,0,1,262
+multiprocessing/managers.py,274,275,Server.serve_client,0,Exception,exception,1,0,0,
+multiprocessing/managers.py,285,296,Server.serve_client,0,AttributeError,other,0,0,0,
+multiprocessing/managers.py,295,296,Server.serve_client,0,Exception,exception,1,0,0,
+multiprocessing/managers.py,298,301,Server.serve_client,0,EOFError,other,0,0,0,
+multiprocessing/managers.py,303,304,Server.serve_client,0,Exception,exception,1,0,0,
+multiprocessing/managers.py,309,310,Server.serve_client,0,Exception,exception,1,0,0,
+multiprocessing/managers.py,311,317,Server.serve_client,0,Exception,exception,1,0,0,
+multiprocessing/managers.py,367,369,Server.shutdown,0,<bare>,bare,1,0,0,
+multiprocessing/managers.py,427,438,Server.incref,0,KeyError,other,0,0,1,438
+multiprocessing/managers.py,672,673,BaseManager._finalize_manager,0,Exception,exception,1,1,0,
+multiprocessing/managers.py,690,691,BaseManager._finalize_manager,0,KeyError,other,0,1,0,
+multiprocessing/managers.py,821,825,BaseProxy._callmethod,0,AttributeError,other,0,0,0,
+multiprocessing/managers.py,882,883,BaseProxy._decref,0,Exception,exception,1,0,0,
+multiprocessing/managers.py,900,902,BaseProxy._after_fork,0,Exception,exception,1,0,0,
+multiprocessing/managers.py,930,931,BaseProxy.__str__,0,Exception,exception,1,0,0,
+multiprocessing/managers.py,965,966,MakeProxyType,0,KeyError,other,0,1,0,
+multiprocessing/managers.py,1372,1374,SharedMemoryManager.SharedMemory,0,BaseException,base,1,0,1,1374
+multiprocessing/managers.py,1384,1386,SharedMemoryManager.ShareableList,0,BaseException,base,1,0,1,1386
+multiprocessing/pool.py,115,117,worker,0,"(EOFError, OSError)",other,0,0,0,
+multiprocessing/pool.py,126,129,worker,0,Exception,exception,1,0,0,
+multiprocessing/pool.py,132,136,worker,0,Exception,exception,1,0,0,
+multiprocessing/pool.py,216,222,Pool.__init__,0,Exception,exception,1,0,1,222
+multiprocessing/pool.py,393,394,Pool._guarded_task_generation,0,Exception,exception,1,0,0,
+multiprocessing/pool.py,541,546,Pool._handle_tasks,0,Exception,exception,1,0,0,
+multiprocessing/pool.py,545,546,Pool._handle_tasks,0,KeyError,other,0,1,0,
+multiprocessing/pool.py,568,569,Pool._handle_tasks,0,OSError,other,0,0,0,
+multiprocessing/pool.py,580,582,Pool._handle_results,0,"(OSError, EOFError)",other,0,0,0,
+multiprocessing/pool.py,596,597,Pool._handle_results,0,KeyError,other,0,1,0,
+multiprocessing/pool.py,603,605,Pool._handle_results,0,"(OSError, EOFError)",other,0,0,0,
+multiprocessing/pool.py,613,614,Pool._handle_results,0,KeyError,other,0,1,0,
+multiprocessing/pool.py,627,628,Pool._handle_results,0,"(OSError, EOFError)",other,0,1,0,
+multiprocessing/pool.py,857,868,IMapIterator.next,0,IndexError,other,0,0,1,860
+multiprocessing/pool.py,864,868,IMapIterator.next,0,IndexError,other,0,0,1,867 868
+multiprocessing/pool.py,951,952,ThreadPool._help_stuff_finish,0,queue.Empty,other,0,1,0,
+multiprocessing/popen_fork.py,28,31,Popen.poll,0,OSError,other,0,0,0,
+multiprocessing/popen_fork.py,50,51,Popen._send_signal,0,ProcessLookupError,other,0,1,0,
+multiprocessing/popen_fork.py,52,54,Popen._send_signal,0,OSError,other,0,0,1,54
+multiprocessing/popen_forkserver.py,69,72,Popen.poll,0,"(OSError, EOFError)",other,0,0,0,
+multiprocessing/popen_spawn_win32.py,79,81,Popen.__init__,0,<bare>,bare,1,0,1,81
+multiprocessing/popen_spawn_win32.py,130,135,Popen.terminate,0,PermissionError,other,0,0,1,135
+multiprocessing/process.py,30,31,<module>,0,OSError,other,0,0,0,
+multiprocessing/process.py,256,257,BaseProcess.sentinel,0,AttributeError,other,0,0,1,257
+multiprocessing/process.py,318,325,BaseProcess._bootstrap,0,SystemExit,other,0,0,0,
+multiprocessing/process.py,326,330,BaseProcess._bootstrap,0,<bare>,bare,1,0,0,
+multiprocessing/queues.py,158,159,Queue.cancel_join_thread,0,AttributeError,other,0,1,0,
+multiprocessing/queues.py,194,198,Queue._start_thread,0,<bare>,bare,1,0,1,198
+multiprocessing/queues.py,273,274,Queue._feed,0,IndexError,other,0,1,0,
+multiprocessing/queues.py,275,292,Queue._feed,0,Exception,exception,1,0,0,
+multiprocessing/reduction.py,177,178,recvfds,0,"(ValueError, IndexError)",other,0,1,0,
+multiprocessing/resource_sharer.py,148,150,_ResourceSharer._serve,0,<bare>,bare,1,0,0,
+multiprocessing/resource_tracker.py,141,143,ResourceTracker.ensure_running,0,ChildProcessError,other,0,1,0,
+multiprocessing/resource_tracker.py,153,154,ResourceTracker.ensure_running,0,Exception,exception,1,1,0,
+multiprocessing/resource_tracker.py,177,179,ResourceTracker.ensure_running,0,<bare>,bare,1,0,1,179
+multiprocessing/resource_tracker.py,192,193,ResourceTracker._check_alive,0,OSError,other,0,0,0,
+multiprocessing/resource_tracker.py,208,216,ResourceTracker._send,0,ReentrantCallError,other,0,0,0,
+multiprocessing/resource_tracker.py,245,246,main,0,Exception,exception,1,1,0,
+multiprocessing/resource_tracker.py,269,273,main,0,Exception,exception,1,0,0,
+multiprocessing/resource_tracker.py,272,273,main,0,<bare>,bare,1,1,0,
+multiprocessing/resource_tracker.py,282,283,main,0,Exception,exception,1,1,0,
+multiprocessing/resource_tracker.py,291,292,main,0,Exception,exception,1,0,0,
+multiprocessing/shared_memory.py,98,99,SharedMemory.__init__,0,FileExistsError,other,0,0,0,
+multiprocessing/shared_memory.py,116,118,SharedMemory.__init__,0,OSError,other,0,0,1,118
+multiprocessing/shared_memory.py,188,189,SharedMemory.__del__,0,OSError,other,0,1,0,
+multiprocessing/shared_memory.py,433,434,ShareableList.__getitem__,0,IndexError,other,0,0,1,434
+multiprocessing/shared_memory.py,447,448,ShareableList.__setitem__,0,IndexError,other,0,0,1,448
+multiprocessing/sharedctypes.py,117,121,synchronized,0,KeyError,other,0,0,0,
+multiprocessing/sharedctypes.py,151,155,make_property,0,KeyError,other,0,0,0,
+multiprocessing/spawn.py,176,177,get_preparation_data,0,ValueError,other,0,1,0,
+multiprocessing/synchronize.py,29,33,<module>,0,ImportError,other,0,0,1,30
+multiprocessing/synchronize.py,60,61,SemLock.__init__,0,FileExistsError,other,0,1,0,
+multiprocessing/synchronize.py,141,142,Semaphore.__repr__,0,Exception,exception,1,0,0,
+multiprocessing/synchronize.py,157,158,BoundedSemaphore.__repr__,0,Exception,exception,1,0,0,
+multiprocessing/synchronize.py,183,184,Lock.__repr__,0,Exception,exception,1,0,0,
+multiprocessing/synchronize.py,209,210,RLock.__repr__,0,Exception,exception,1,0,0,
+multiprocessing/synchronize.py,250,251,Condition.__repr__,0,Exception,exception,1,0,0,
+multiprocessing/util.py,171,172,_run_after_forkers,0,Exception,exception,1,0,0,
+multiprocessing/util.py,218,219,Finalize.__call__,0,KeyError,other,0,0,0,
+multiprocessing/util.py,238,239,Finalize.cancel,0,KeyError,other,0,1,0,
+multiprocessing/util.py,253,254,Finalize.__repr__,0,"(AttributeError, TypeError)",other,0,0,0,
+multiprocessing/util.py,304,306,_run_finalizers,0,Exception,exception,1,0,0,
+multiprocessing/util.py,400,401,<module>,0,Exception,exception,1,0,0,
+multiprocessing/util.py,419,420,_close_stdin,0,"(OSError, ValueError)",other,0,1,0,
+multiprocessing/util.py,426,428,_close_stdin,0,<bare>,bare,1,0,1,428
+multiprocessing/util.py,429,430,_close_stdin,0,"(OSError, ValueError)",other,0,1,0,
+multiprocessing/util.py,439,440,_flush_std_streams,0,"(AttributeError, ValueError)",other,0,1,0,
+multiprocessing/util.py,443,444,_flush_std_streams,0,"(AttributeError, ValueError)",other,0,1,0,
+unittest/async_case.py,74,77,IsolatedAsyncioTestCase.enterAsyncContext,0,AttributeError,other,0,0,1,75
+unittest/case.py,59,60,_Outcome.testPartExecutor,0,KeyboardInterrupt,other,0,0,1,60
+unittest/case.py,61,63,_Outcome.testPartExecutor,0,SkipTest,other,0,0,0,
+unittest/case.py,64,65,_Outcome.testPartExecutor,0,_ShouldStop,other,0,1,0,
+unittest/case.py,66,78,_Outcome.testPartExecutor,0,<bare>,bare,1,0,0,
+unittest/case.py,113,115,_enter_context,0,AttributeError,other,0,0,1,114
+unittest/case.py,140,141,doModuleCleanups,0,Exception,exception,1,0,0,
+unittest/case.py,235,236,_AssertRaisesBaseContext.handle,0,AttributeError,other,0,0,0,
+unittest/case.py,257,258,_AssertRaisesContext.__exit__,0,AttributeError,other,0,0,0,
+unittest/case.py,307,308,_AssertWarnsContext.__exit__,0,AttributeError,other,0,0,0,
+unittest/case.py,404,409,TestCase.__init__,0,AttributeError,other,0,0,1,408
+unittest/case.py,554,557,TestCase._addExpectedFailure,0,AttributeError,other,0,0,0,
+unittest/case.py,564,572,TestCase._addUnexpectedSuccess,0,AttributeError,other,0,0,1,570
+unittest/case.py,571,572,TestCase._addUnexpectedSuccess,0,_UnexpectedSuccess,other,0,0,0,
+unittest/case.py,579,581,TestCase._addDuration,0,AttributeError,other,0,0,0,
+unittest/case.py,686,687,TestCase.doClassCleanups,0,Exception,exception,1,0,0,
+unittest/case.py,747,748,TestCase._formatMessage,0,UnicodeDecodeError,other,0,0,0,
+unittest/case.py,1004,1006,TestCase.assertSequenceEqual,0,"(TypeError, NotImplementedError)",other,0,0,0,
+unittest/case.py,1011,1013,TestCase.assertSequenceEqual,0,"(TypeError, NotImplementedError)",other,0,0,0,
+unittest/case.py,1026,1029,TestCase.assertSequenceEqual,0,"(TypeError, IndexError, NotImplementedError)",other,0,0,0,
+unittest/case.py,1033,1036,TestCase.assertSequenceEqual,0,"(TypeError, IndexError, NotImplementedError)",other,0,0,0,
+unittest/case.py,1054,1056,TestCase.assertSequenceEqual,0,"(TypeError, IndexError, NotImplementedError)",other,0,0,0,
+unittest/case.py,1063,1065,TestCase.assertSequenceEqual,0,"(TypeError, IndexError, NotImplementedError)",other,0,0,0,
+unittest/case.py,1119,1120,TestCase.assertSetEqual,0,TypeError,other,0,0,0,
+unittest/case.py,1121,1122,TestCase.assertSetEqual,0,AttributeError,other,0,0,0,
+unittest/case.py,1126,1127,TestCase.assertSetEqual,0,TypeError,other,0,0,0,
+unittest/case.py,1128,1129,TestCase.assertSetEqual,0,AttributeError,other,0,0,0,
+unittest/case.py,1202,1204,TestCase.assertCountEqual,0,TypeError,other,0,0,0,
+unittest/loader.py,114,118,TestLoader.loadTestsFromModule,0,Exception,exception,1,0,0,
+unittest/loader.py,139,147,TestLoader.loadTestsFromName,0,ImportError,other,0,0,0,
+unittest/loader.py,153,171,TestLoader.loadTestsFromName,0,AttributeError,other,0,0,0,
+unittest/loader.py,285,286,TestLoader.discover,0,ImportError,other,0,0,0,
+unittest/loader.py,293,301,TestLoader.discover,0,AttributeError,other,0,0,1,296 299
+unittest/loader.py,397,398,TestLoader._find_test_path,0,case.SkipTest,other,0,0,0,
+unittest/loader.py,399,403,TestLoader._find_test_path,0,<bare>,bare,1,0,0,
+unittest/loader.py,430,431,TestLoader._find_test_path,0,case.SkipTest,other,0,0,0,
+unittest/loader.py,432,436,TestLoader._find_test_path,0,<bare>,bare,1,0,0,
+unittest/main.py,269,274,TestProgram.runTests,0,TypeError,other,0,0,0,
+unittest/main.py,275,277,TestProgram.runTests,0,TypeError,other,0,0,0,
+unittest/mock.py,112,113,_get_signature_object,0,AttributeError,other,0,0,0,
+unittest/mock.py,120,122,_get_signature_object,0,ValueError,other,0,0,0,
+unittest/mock.py,146,147,_copy_func_details,0,AttributeError,other,0,1,0,
+unittest/mock.py,692,697,NonCallableMock.__getattr__,0,InvalidSpecError,other,0,0,1,694
+unittest/mock.py,897,898,NonCallableMock._call_matcher,0,TypeError,other,0,0,0,
+unittest/mock.py,999,1000,NonCallableMock.assert_has_calls,0,ValueError,other,0,0,0,
+unittest/mock.py,1109,1112,_try_iter,0,TypeError,other,0,0,0,
+unittest/mock.py,1428,1429,_patch.get_original,0,"(AttributeError, KeyError)",other,0,0,0,
+unittest/mock.py,1593,1595,_patch.__enter__,0,<bare>,bare,1,0,1,1595
+unittest/mock.py,1633,1635,_patch.stop,0,ValueError,other,0,0,0,
+unittest/mock.py,1644,1646,_get_target,0,"(TypeError, ValueError, AttributeError)",other,0,0,1,1645
+unittest/mock.py,1906,1911,_patch_dict._patch_dict,0,AttributeError,other,0,0,0,
+unittest/mock.py,1919,1922,_patch_dict._patch_dict,0,AttributeError,other,0,0,0,
+unittest/mock.py,1933,1935,_patch_dict._unpatch_dict,0,AttributeError,other,0,0,0,
+unittest/mock.py,1956,1958,_patch_dict.stop,0,ValueError,other,0,0,0,
+unittest/mock.py,1966,1969,_clear_dict,0,AttributeError,other,0,0,0,
+unittest/mock.py,2237,2238,<module>,0,ValueError,other,0,0,0,
+unittest/mock.py,2295,2298,AsyncMockMixin._execute_mock_call,0,StopIteration,other,0,0,1,2298
+unittest/mock.py,2415,2416,AsyncMockMixin.assert_has_awaits,0,ValueError,other,0,0,0,
+unittest/mock.py,2579,2580,_Call.__eq__,0,TypeError,other,0,0,0,
+unittest/mock.py,2811,2812,create_autospec,0,AttributeError,other,0,0,0,
+unittest/mock.py,3029,3030,seal,0,AttributeError,other,0,0,0,
+unittest/mock.py,3052,3053,_AsyncIterator.__anext__,0,StopIteration,other,0,1,0,
+unittest/runner.py,197,200,TextTestRunner._makeResult,0,TypeError,other,0,0,0,
+unittest/runner.py,264,265,TextTestRunner.run,0,AttributeError,other,0,1,0,
+unittest/suite.py,73,75,BaseTestSuite._removeTestAtIndex,0,TypeError,other,0,1,0,
+unittest/suite.py,155,158,TestSuite._handleClassSetUp,0,TypeError,other,0,1,0,
+unittest/suite.py,167,178,TestSuite._handleClassSetUp,0,Exception,exception,1,0,1,169
+unittest/suite.py,173,174,TestSuite._handleClassSetUp,0,TypeError,other,0,1,0,
+unittest/suite.py,208,209,TestSuite._handleModuleFixture,0,KeyError,other,0,0,0,
+unittest/suite.py,216,222,TestSuite._handleModuleFixture,0,Exception,exception,1,0,1,218
+unittest/suite.py,226,229,TestSuite._handleModuleFixture,0,Exception,exception,1,0,0,
+unittest/suite.py,259,260,TestSuite._handleModuleTearDown,0,KeyError,other,0,0,0,
+unittest/suite.py,268,273,TestSuite._handleModuleTearDown,0,Exception,exception,1,0,1,270
+unittest/suite.py,276,281,TestSuite._handleModuleTearDown,0,Exception,exception,1,0,1,278
+unittest/suite.py,307,313,TestSuite._tearDownPreviousClass,0,Exception,exception,1,0,1,309
+unittest/suite.py,370,371,_isnotsuite,0,TypeError,other,0,0,0,
+unittest/util.py,48,49,safe_repr,0,Exception,exception,1,0,0,
+unittest/util.py,91,94,sorted_list_difference,0,IndexError,other,0,0,0,
+unittest/util.py,109,110,unorderable_list_difference,0,ValueError,other,0,0,0,
+urllib/parse.py,610,613,urljoin,0,IndexError,other,0,1,0,
+urllib/parse.py,675,677,_unquote_impl,0,KeyError,other,0,0,0,
+urllib/parse.py,1009,1011,urlencode,0,TypeError,other,0,0,1,1010
+urllib/parse.py,1043,1046,urlencode,0,TypeError,other,0,0,0,
+urllib/parse.py,1072,1074,_to_bytes,0,UnicodeError,other,0,0,1,1073
+urllib/request.py,112,113,<module>,0,ImportError,other,0,0,0,
+urllib/request.py,287,288,urlcleanup,0,OSError,other,0,1,0,
+urllib/request.py,454,455,OpenerDirector.add_handler,0,ValueError,other,0,1,0,
+urllib/request.py,1151,1152,AbstractDigestAuthHandler.get_authorization,0,KeyError,other,0,0,0,
+urllib/request.py,1346,1347,AbstractHTTPHandler.do_open,0,OSError,other,0,0,1,1347
+urllib/request.py,1349,1351,AbstractHTTPHandler.do_open,0,<bare>,bare,1,0,1,1351
+urllib/request.py,1494,1495,FileHandler.get_names,0,socket.gaierror,other,0,0,0,
+urllib/request.py,1522,1523,FileHandler.open_local_file,0,OSError,other,0,0,1,1523
+urllib/request.py,1529,1530,_safe_gethostbyname,0,socket.gaierror,other,0,0,0,
+urllib/request.py,1557,1558,FTPHandler.ftp_open,0,OSError,other,0,0,1,1558
+urllib/request.py,1582,1583,FTPHandler.ftp_open,0,ftplib.all_errors,other,0,0,1,1583
+urllib/request.py,1768,1769,URLopener.cleanup,0,OSError,other,0,1,0,
+urllib/request.py,1811,1812,URLopener.open,0,"(HTTPError, URLError)",other,0,0,1,1812
+urllib/request.py,1813,1814,URLopener.open,0,OSError,other,0,0,1,1814
+urllib/request.py,1840,1841,URLopener.retrieve,0,OSError,other,0,1,0,
+urllib/request.py,1967,1969,URLopener._open_generic_http,0,http.client.BadStatusLine,other,0,0,1,1969
+urllib/request.py,2041,2042,URLopener.open_local_file,0,OSError,other,0,0,1,2042
+urllib/request.py,2120,2121,URLopener.open_ftp,0,ftperrors(),dynamic,0,0,1,2121
+urllib/request.py,2136,2137,URLopener.open_data,0,ValueError,other,0,0,1,2137
+urllib/request.py,2379,2381,FancyURLopener.prompt_user_passwd,0,KeyboardInterrupt,other,0,0,0,
+urllib/request.py,2401,2402,thishost,0,socket.gaierror,other,0,0,0,
+urllib/request.py,2440,2442,ftpwrapper.__init__,0,<bare>,bare,1,0,1,2442
+urllib/request.py,2460,2462,ftpwrapper.retrfile,0,ftplib.all_errors,other,0,0,0,
+urllib/request.py,2469,2471,ftpwrapper.retrfile,0,ftplib.error_perm,other,0,0,1,2471
+urllib/request.py,2481,2482,ftpwrapper.retrfile,0,ftplib.error_perm,other,0,0,1,2482
+urllib/request.py,2503,2504,ftpwrapper.endtransfer,0,ftperrors(),dynamic,0,1,0,
+urllib/request.py,2521,2522,ftpwrapper.real_close,0,ftperrors(),dynamic,0,1,0,
+urllib/request.py,2574,2575,proxy_bypass_environment,0,KeyError,other,0,0,0,
+urllib/request.py,2631,2632,_proxy_bypass_macosx_sysconf,0,AddressValueError,other,0,1,0,
+urllib/request.py,2731,2733,getproxies_registry,0,ImportError,other,0,0,0,
+urllib/request.py,2764,2768,getproxies_registry,0,"(OSError, ValueError, TypeError)",other,0,1,0,
+urllib/request.py,2783,2785,proxy_bypass_registry,0,ImportError,other,0,0,0,
+urllib/request.py,2794,2795,proxy_bypass_registry,0,OSError,other,0,0,0,
+urllib/robotparser.py,64,69,RobotFileParser.read,0,urllib.error.HTTPError,other,0,0,0,

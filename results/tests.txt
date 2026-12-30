@@ -1,0 +1,24 @@
+test_bare (test_study.Rules.test_bare) ... ok
+test_comment (test_study.Rules.test_comment) ... ok
+test_conditional (test_study.Rules.test_conditional) ... ok
+test_dynamic (test_study.Rules.test_dynamic) ... ok
+test_invalid (test_study.Rules.test_invalid) ... ok
+test_mixed (test_study.Rules.test_mixed) ... ok
+test_nested (test_study.Rules.test_nested) ... ok
+test_other (test_study.Rules.test_other) ... ok
+test_priority (test_study.Rules.test_priority) ... ok
+test_raise (test_study.Rules.test_raise) ... ok
+test_scope (test_study.Rules.test_scope) ... ok
+test_star (test_study.Rules.test_star) ... ok
+test_text (test_study.Rules.test_text) ... ok
+test_tuple (test_study.Rules.test_tuple) ... ok
+test_error (test_study.Storage.test_error) ... ok
+test_repeat_and_verify (test_study.Storage.test_repeat_and_verify) ... ok
+test_rollback (test_study.Storage.test_rollback) ... ok
+test_zero (test_study.Storage.test_zero) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.060s
+
+OK
+OK: 1 files, 1 except positions, 3 CSV exports
